@@ -20,7 +20,7 @@
     "iconv-lite": "^0.4.24",
     "jschardet": "^2.1.0",
     "sanitize-filename": "^1.6.1",
-    "unzipper": "^0.9.15"
+    "unzipper": "^0.12.4"
   },
   "devDependencies": {
     "@honeo/test": "^3.3.0"
